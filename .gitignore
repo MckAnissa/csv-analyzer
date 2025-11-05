@@ -3,3 +3,8 @@ __pycache__/
 .pytest_cache/
 *.png
 report.md
+venv/
+__pycache__/
+.pytest_cache/
+*.png
+report.md
